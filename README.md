@@ -1,17 +1,21 @@
-![Peter Jungwirth · PJ Labs — Open-source genomics in Rust](assets/banner.svg)
+# Peter Jungwirth · PJ Labs
 
-I build open-source tools in Rust for analysing whole-genome sequencing data locally. I’m particularly interested in what short reads can tell us about regions where several copies of a gene look nearly identical.
+I develop [Genome for macOS](https://pjlabs.dev/en/) and open-source research tools in Rust. Genome lets you analyse whole-genome sequencing data locally on your Mac, from raw reads to a report.
 
-One question guides my work: **When do the reads support a precise result, and when should the software leave it open?** For example, [lpa-wgs](https://github.com/pjlabsdev/lpa-wgs) estimates the total number of KIV-2 repeats across both chromosomes. It reports separate counts only when the reads distinguish the two alleles.
-
-[Website](https://pjlabs.dev) · [All repositories](https://github.com/pjlabsdev?tab=repositories)
+<a href="https://pjlabs.dev/en/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://pjlabs.dev/screenshots/genome-window-01-en-dark.webp?v=20261026a"><img src="https://pjlabs.dev/screenshots/genome-window-01-en-light.webp?v=20261026a" width="100%" alt="Genome for macOS showing the main analysis workflow"></picture></a>
 
 <p align="center">
-  <a href="https://github.com/pjlabsdev/lpa-wgs"><img src="assets/lpa.svg" width="380" alt="Illustrative KIV-2 repeat counts of 5 and 8 give a total of 13 across two chromosomes."></a>
-  <a href="https://github.com/pjlabsdev/hla-wgs/tree/main/validation/results/short_read_2026_11"><img src="assets/hla.svg" width="380" alt="HLA two-field accuracy across eight genes in 184 held-out samples: 2,937 of 2,941 alleles correct (99.86%)."></a>
+  <a href="https://pjlabs.dev/screenshots/1024/genome-window-05-en-light.webp?v=20261026a"><picture><source media="(prefers-color-scheme: dark)" srcset="https://pjlabs.dev/screenshots/1024/genome-window-05-en-dark.webp?v=20261026a"><img src="https://pjlabs.dev/screenshots/1024/genome-window-05-en-light.webp?v=20261026a" width="49%" alt="Genome analysis options grouped by area"></picture></a>
+  <a href="https://pjlabs.dev/screenshots/1024/genome-window-07-en-light.webp?v=20261026a"><picture><source media="(prefers-color-scheme: dark)" srcset="https://pjlabs.dev/screenshots/1024/genome-window-07-en-dark.webp?v=20261026a"><img src="https://pjlabs.dev/screenshots/1024/genome-window-07-en-light.webp?v=20261026a" width="49%" alt="Genome report sources and options"></picture></a>
 </p>
 
+[Genome for macOS](https://pjlabs.dev/en/) · [All repositories](https://github.com/pjlabsdev?tab=repositories)
+
 ## Research software
+
+I’m particularly interested in what short reads can tell us about regions where several copies of a gene look nearly identical.
+
+One question guides my work: **When do the reads support a precise result, and when should the software leave it open?** For example, [lpa-wgs](https://github.com/pjlabsdev/lpa-wgs) estimates the total number of KIV-2 repeats across both chromosomes. It reports separate counts only when the reads distinguish the two alleles.
 
 | Project | What it reports | Cite |
 | --- | --- | --- |
